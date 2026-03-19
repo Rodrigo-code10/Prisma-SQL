@@ -1,0 +1,5 @@
+{
+  "/libros/[id]/actualizar/page": "app/libros/[id]/actualizar/page.js",
+  "/libros/new/page": "app/libros/new/page.js",
+  "/libros/page": "app/libros/page.js"
+}

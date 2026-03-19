@@ -1,0 +1,35 @@
+{
+  "node": {
+    "60a74df662c41682175a9aa703c52cc77105e8b74d": {
+      "workers": {
+        "app/libros/[id]/actualizar/page": {
+          "moduleId": "[project]/.next-internal/server/app/libros/[id]/actualizar/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/libros/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "actualizarLibro",
+          "filename": "app/libros/actions.ts"
+        }
+      },
+      "layer": {
+        "app/libros/[id]/actualizar/page": "action-browser"
+      },
+      "exportedName": "actualizarLibro",
+      "filename": "app/libros/actions.ts"
+    },
+    "400fcef404103e7c35c6b59b6cb0ea8bf26dc5a7ce": {
+      "workers": {
+        "app/libros/[id]/actualizar/page": {
+          "moduleId": "[project]/.next-internal/server/app/libros/[id]/actualizar/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/libros/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "insertarLibro",
+          "filename": "app/libros/actions.ts"
+        }
+      },
+      "layer": {
+        "app/libros/[id]/actualizar/page": "action-browser"
+      },
+      "exportedName": "insertarLibro",
+      "filename": "app/libros/actions.ts"
+    }
+  },
+  "edge": {}
+}

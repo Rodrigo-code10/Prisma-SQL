@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40a020e5e309be29d7e11712946e327ef0e422d99f": {
+      "workers": {
+        "app/libros/page": {
+          "moduleId": "[project]/.next-internal/server/app/libros/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/libros/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "borrarLibro",
+          "filename": "app/libros/actions.ts"
+        }
+      },
+      "layer": {
+        "app/libros/page": "action-browser"
+      },
+      "exportedName": "borrarLibro",
+      "filename": "app/libros/actions.ts"
+    }
+  },
+  "edge": {}
+}
