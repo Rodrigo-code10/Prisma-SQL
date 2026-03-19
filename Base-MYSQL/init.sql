@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS libros_db;
+CREATE DATABASE IF NOT EXISTS prisma_shadow;
+
+GRANT ALL PRIVILEGES ON libros_db.* TO 'user'@'%';
+GRANT ALL PRIVILEGES ON prisma_shadow.* TO 'user'@'%';
+GRANT CREATE, DROP ON *.* TO 'user'@'%';
+
+FLUSH PRIVILEGES;
